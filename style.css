@@ -1,0 +1,63 @@
+:root {
+    --primary-color: #00f3ff;
+    --secondary-color: #bc13fe;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #050510;
+    color: #ffffff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #050510;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-color);
+}
+
+/* Utilities */
+.ls-1 {
+    letter-spacing: 1px;
+}
+
+.neon-text {
+    text-shadow: 0 0 10px var(--primary-color), 0 0 20px var(--primary-color);
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hover-white:hover {
+    color: #fff !important;
+}
+
+.hover-shadow:hover {
+    box-shadow: 0 10px 30px rgba(0, 243, 255, 0.2) !important;
+    border-color: var(--primary-color) !important;
+    transform: translateY(-5px);
+}
+
+.transition-all {
+    transition: all 0.3s ease;
+}
+
+/* Hero Video */
+video {
+    object-fit: cover;
+}
